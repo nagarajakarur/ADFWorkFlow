@@ -1,0 +1,9 @@
+{
+	"name": "adf-course-karur",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "5dd5693b-7710-4b0a-b4f7-e18e8c910498",
+		"tenantId": "7163798c-dc2a-4a88-807f-4397ce05ad52"
+	}
+}

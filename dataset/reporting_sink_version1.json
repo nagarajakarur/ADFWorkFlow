@@ -1,0 +1,33 @@
+{
+	"name": "reporting_sink_version1",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "linkedservice_datalake_version1",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"p_file_name1": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@dataset().p_file_name1",
+					"type": "Expression"
+				},
+				"folderPath": "csvfiles_version1",
+				"fileSystem": "reporting"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
