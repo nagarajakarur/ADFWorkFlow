@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-course-karur"
+		},
+		"LinkedServiceDL_accountKey": {
+			"value": ""
+		},
+		"linkedservice_datalake_version1_accountKey": {
+			"value": ""
+		},
+		"LinkedServiceDL_properties_typeProperties_url": {
+			"value": "https://storageadfkarur2025.dfs.core.windows.net/"
+		},
+		"linked_git_properties_typeProperties_url": {
+			"value": "https://raw.githubusercontent.com "
+		},
+		"linked_git_version1_properties_typeProperties_url": {
+			"value": "https://raw.githubusercontent.com"
+		},
+		"linkedservice_datalake_version1_properties_typeProperties_url": {
+			"value": "https://storageadfkarur2025.dfs.core.windows.net/"
+		},
+		"ManagerTrigger_Versoin1_properties_typeProperties_scope": {
+			"value": "/subscriptions/4bc39141-783a-4aaa-bf63-3032c9486bd0/resourceGroups/RG_ADFCourse/providers/Microsoft.Storage/storageAccounts/storageadfkarur2025"
+		},
+		"managertrigger_properties_typeProperties_scope": {
+			"value": "/subscriptions/4bc39141-783a-4aaa-bf63-3032c9486bd0/resourceGroups/RG_ADFCourse/providers/Microsoft.Storage/storageAccounts/storageadfkarur2025"
+		}
+	}
+}
